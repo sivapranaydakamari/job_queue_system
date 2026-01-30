@@ -1,11 +1,3 @@
-Perfect 👍
-Here’s a **clean, human-written, not-too-long README.md** that sounds natural (not AI-ish, not over-formal) and fits exactly what you built.
-
-You can **copy-paste this directly as `README.md`**.
-
----
-
-````md
 # Job Queue System (Async Background Processing)
 
 This project is a backend system for handling long-running tasks asynchronously using a job queue.  
